@@ -650,6 +650,29 @@ Let's get started: [How does Linear Attention work?](https://outcomeschool.com/b
 
 ---
 
+## How does Mamba work?
+
+In this blog, we will learn about how Mamba works. We will also see the problem with Transformers on long text, what a State Space Model is and how its hidden state works as a memory, what makes Mamba "selective", how Mamba trains fast on a GPU, how the Mamba block is built, and where Mamba works well and where it fails.
+
+We will cover the following:
+
+* The problem with Transformers on long text
+* What came before: RNNs
+* What is a State Space Model?
+* The hidden state
+* The problem with the old State Space Models
+* What is Mamba?
+* How does selection work in Mamba?
+* How does Mamba train fast?
+* The Mamba block
+* A small code example
+* Transformer vs Mamba
+* Where Mamba works well and where it fails
+
+Let's get started: [How does Mamba work?](https://outcomeschool.com/blog/mamba)
+
+---
+
 ## Math Behind RoPE (Rotary Position Embedding)
 
 In this blog, we will learn about the math behind Rotary Position Embedding (RoPE) and why it is used in modern Large Language Models.
