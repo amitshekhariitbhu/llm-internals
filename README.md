@@ -644,6 +644,30 @@ Let's get started: [LoRA: Low-Rank Adaptation of LLMs](https://outcomeschool.com
 
 ---
 
+## How does QLoRA fine-tune on one GPU?
+
+In this blog, we will learn about how QLoRA fine-tunes a large language model on one GPU. We will also see why full fine-tuning needs so much memory, how LoRA trains only small adapters, how quantization shrinks the model to 4-bit, the three tricks that QLoRA adds on top, a short code example, and where QLoRA works well and where it fails.
+
+We will cover the following:
+
+* What is fine-tuning?
+* Why does full fine-tuning need so much memory?
+* What is LoRA?
+* What is quantization?
+* What is QLoRA?
+* Trick 1: 4-bit NormalFloat (NF4)
+* Trick 2: Double Quantization
+* Trick 3: Paged Optimizers
+* How one training step works in QLoRA
+* The memory math: why it fits on one GPU
+* A simple example of QLoRA in code
+* Full fine-tuning vs LoRA vs QLoRA
+* Where QLoRA works well and where it fails
+
+Let's get started: [How does QLoRA fine-tune on one GPU?](https://outcomeschool.com/blog/quantized-low-rank-adaptation-qlora)
+
+---
+
 ## Large Reasoning Models (LRMs)
 
 In this blog, we will learn about Large Reasoning Models (LRMs), how they are different from standard Large Language Models, how they think before they answer, how they are trained, and when we must use them.
