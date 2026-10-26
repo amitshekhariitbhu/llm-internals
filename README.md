@@ -606,6 +606,29 @@ Let's get started: [How does Multi-Head Latent Attention work?](https://outcomes
 
 ---
 
+## How does Linear Attention work?
+
+In this blog, we will learn about how Linear Attention works. We will also see how normal attention works with queries, keys, and values, why it becomes slow on long text, how a small change in the order of multiplication removes that slowness, how Linear Attention becomes a running memory while generating text, what we lose in the process, and how modern versions fix these problems.
+
+We will cover the following:
+
+* What is attention?
+* Query, Key, and Value
+* How does normal attention work?
+* The problem: quadratic cost
+* The key idea behind Linear Attention
+* What is a feature map?
+* How does Linear Attention work?
+* Linear Attention as a running memory
+* Linear Attention in code
+* Normal Attention vs Linear Attention
+* What do we lose?
+* Modern versions of Linear Attention
+
+Let's get started: [How does Linear Attention work?](https://outcomeschool.com/blog/linear-attention)
+
+---
+
 ## Math Behind RoPE (Rotary Position Embedding)
 
 In this blog, we will learn about the math behind Rotary Position Embedding (RoPE) and why it is used in modern Large Language Models.
