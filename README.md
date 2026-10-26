@@ -583,6 +583,29 @@ Let's get started: [Grouped Query Attention](https://outcomeschool.com/blog/grou
 
 ---
 
+## How does Multi-Head Latent Attention work?
+
+In this blog, we will learn about how Multi-Head Latent Attention works. We will also see why the KV cache becomes a big memory problem, how Multi-Query and Grouped-Query Attention tried to solve it, how MLA compresses keys and values into a small latent vector, the weight-merging trick that keeps it fast, how decoupled RoPE handles position information, and where it works well and where it has trade-offs.
+
+We will cover the following:
+
+* What is attention?
+* What is multi-head attention?
+* The problem: the KV cache becomes huge
+* Earlier fixes: Multi-Query and Grouped-Query Attention
+* What is Multi-Head Latent Attention?
+* How does MLA work step by step?
+* How much memory does MLA save?
+* Merging the weights
+* The position problem and decoupled RoPE
+* MLA in code
+* MHA vs MQA vs GQA vs MLA
+* Where it works well and where it has trade-offs
+
+Let's get started: [How does Multi-Head Latent Attention work?](https://outcomeschool.com/blog/multi-head-latent-attention-mla)
+
+---
+
 ## Math Behind RoPE (Rotary Position Embedding)
 
 In this blog, we will learn about the math behind Rotary Position Embedding (RoPE) and why it is used in modern Large Language Models.
