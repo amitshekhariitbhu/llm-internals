@@ -916,6 +916,29 @@ Let's get started: [Why Do LLMs Hallucinate? The Token-Level Explanation](https:
 
 ---
 
+## How does Mechanistic Interpretability work?
+
+In this blog, we will learn about how Mechanistic Interpretability works. We will also see why a neural network is called a black box, what features and circuits mean, why one neuron often does many jobs, how sparse autoencoders pull ideas apart, how researchers test their guesses by changing the insides of a model, and where this field works well and where it still fails.
+
+We will cover the following:
+
+* What is a neural network?
+* The black box problem
+* What is Mechanistic Interpretability?
+* Features: the ideas inside the model
+* Circuits: how features connect
+* The problem: one neuron, many jobs
+* Superposition: why it happens
+* Sparse Autoencoders: pulling ideas apart
+* Testing our guesses with interventions
+* A real example: induction heads
+* The full workflow
+* Where it works well and where it fails
+
+Let's get started: [How does Mechanistic Interpretability work?](https://outcomeschool.com/blog/mechanistic-interpretability)
+
+---
+
 ## How Does LLM Watermarking Work?
 
 In this blog, we will learn about how LLM watermarking works, the hidden signal that a model quietly leaves inside the text it writes. We will also see why we need it, how an LLM picks one token at a time, how a secret key silently changes those choices without touching the meaning, how a detector finds that hidden pattern later, why the quality of the text does not break, how it is different from an AI text detector, and where it works well and where it fails.
