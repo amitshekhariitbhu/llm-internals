@@ -1049,6 +1049,25 @@ Let's get started: [How does Mechanistic Interpretability work?](https://outcome
 
 ---
 
+## What are Sparse Autoencoders (SAEs)? How They Find Features Inside LLMs
+
+In this blog, we will learn about Sparse Autoencoders (SAEs) and how they find features inside LLMs. We will also see what the numbers inside an LLM look like, why a single neuron does not mean a single idea, how an autoencoder becomes a feature finder when we make it sparse, how we label the features it finds, how we use those features to understand and steer an LLM, and where it works well and where it fails.
+
+We will cover the following:
+
+* What happens inside an LLM?
+* The problem: one neuron, many meanings
+* What is an Autoencoder?
+* What is a Sparse Autoencoder?
+* How does an SAE find features?
+* How do we know what a feature means?
+* What can we do with these features?
+* Advantages and disadvantages
+
+Let's get started: [What are Sparse Autoencoders (SAEs)? How They Find Features Inside LLMs](https://outcomeschool.com/blog/sparse-autoencoder-sae)
+
+---
+
 ## How Does LLM Watermarking Work?
 
 In this blog, we will learn about how LLM watermarking works, the hidden signal that a model quietly leaves inside the text it writes. We will also see why we need it, how an LLM picks one token at a time, how a secret key silently changes those choices without touching the meaning, how a detector finds that hidden pattern later, why the quality of the text does not break, how it is different from an AI text detector, and where it works well and where it fails.
