@@ -673,6 +673,26 @@ Let's get started: [How does Mamba work?](https://outcomeschool.com/blog/mamba)
 
 ---
 
+## What is a Looped Transformer and How Does It Work?
+
+In this blog, we will learn about what a Looped Transformer is and how it works. We will also see how a normal Transformer works and why stacking more layers is costly, how looping the same layers gives the model more thinking steps, how the model keeps the original question in mind while looping, how it decides how many times to loop, how it thinks without writing words, and where it works well and where it fails.
+
+We will cover the following:
+
+* A quick look at how a normal Transformer works
+* The problem with stacking more and more layers
+* What is a Looped Transformer?
+* How does a Looped Transformer work?
+* Keeping the original question in mind
+* How many times should we loop?
+* Thinking without writing words
+* Advantages and disadvantages
+* Normal Transformer vs Looped Transformer
+
+Let's get started: [What is a Looped Transformer and How Does It Work?](https://outcomeschool.com/blog/looped-transformer)
+
+---
+
 ## Math Behind RoPE (Rotary Position Embedding)
 
 In this blog, we will learn about the math behind Rotary Position Embedding (RoPE) and why it is used in modern Large Language Models.
