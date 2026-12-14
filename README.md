@@ -733,6 +733,26 @@ Let's get started: [Math Behind RoPE (Rotary Position Embedding)](https://outcom
 
 ---
 
+## How do LLMs extend their Context Window? Position Interpolation and YaRN Explained
+
+In this blog, we will learn about how LLMs extend their Context Window. We will also see what a Context Window is, why we cannot just give longer text to a model, how RoPE marks positions and why it breaks on long text, how Position Interpolation squeezes positions into the known range, how NTK-aware scaling and YaRN improve on it by treating fast and slow parts differently, and where each approach works well and where it fails.
+
+We will cover the following:
+
+* What is a Context Window?
+* Why not just train on long text?
+* A quick look at RoPE
+* Why does a model fail on longer text?
+* Approach 1: Just use bigger positions
+* Approach 2: Position Interpolation
+* Approach 3: NTK-aware scaling
+* Approach 4: YaRN
+* Comparison of all approaches
+
+Let's get started: [How do LLMs extend their Context Window? Position Interpolation and YaRN Explained](https://outcomeschool.com/blog/context-window-extension)
+
+---
+
 ## RMSNorm (Root Mean Square Layer Normalization)
 
 In this blog, we will learn about RMSNorm, a faster and simpler alternative to Layer Normalization that powers most modern Large Language Models like Llama, Mistral, Gemma, Qwen, PaLM, and DeepSeek.
