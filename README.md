@@ -693,6 +693,25 @@ Let's get started: [What is a Looped Transformer and How Does It Work?](https://
 
 ---
 
+## What is Positional Encoding in Transformers? Sinusoidal, Learned, RoPE, and ALiBi Explained
+
+In this blog, we will learn about Positional Encoding in Transformers. We will also see why a Transformer cannot see word order on its own, how Sinusoidal Positional Encoding uses waves to mark each position, how Learned Positional Encoding lets the model learn positions by itself, how RoPE rotates the query and the key to capture the distance between tokens, how ALiBi adds a penalty for distance, and when to use which one.
+
+We will cover the following:
+
+* Why does a Transformer need position information?
+* What is Positional Encoding?
+* Sinusoidal Positional Encoding
+* Learned Positional Encoding
+* Absolute vs Relative position
+* RoPE (Rotary Position Embedding)
+* ALiBi (Attention with Linear Biases)
+* Comparison of all four
+
+Let's get started: [What is Positional Encoding in Transformers? Sinusoidal, Learned, RoPE, and ALiBi Explained](https://outcomeschool.com/blog/positional-encoding-in-transformers)
+
+---
+
 ## Math Behind RoPE (Rotary Position Embedding)
 
 In this blog, we will learn about the math behind Rotary Position Embedding (RoPE) and why it is used in modern Large Language Models.
